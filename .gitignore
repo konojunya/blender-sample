@@ -205,3 +205,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Blender
+*.blend1
+*.blend2
+*.blend@
+*.blend?
+
+# Generated renders
+renders/
