@@ -1,5 +1,7 @@
 # blender-sample
 
+![screenshot](screenshot.png)
+
 ![apple](renders/apple.png)
 
 Minimal Blender project driven by Python scripts.
