@@ -211,6 +211,3 @@ __marimo__/
 *.blend2
 *.blend@
 *.blend?
-
-# Generated renders
-renders/

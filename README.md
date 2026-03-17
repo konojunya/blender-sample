@@ -1,5 +1,7 @@
 # blender-sample
 
+![apple](renders/apple.png)
+
 Minimal Blender project driven by Python scripts.
 
 The repo treats Python as the source of truth. `main.blend` exists as a stable project file for opening in Blender, but geometry is recreated from scripts so the scene setup stays reproducible.

@@ -66,8 +66,8 @@ class LeafSettings:
     width: float = 0.24
     curve_height: float = 0.08
     thickness: float = 0.022
-    offset: Vector3 = (0.28, -0.01, 0.12)
-    rotation_degrees: Vector3 = (52.0, -18.0, -58.0)
+    offset: Vector3 = (0.15, -0.02, 0.48)
+    rotation_degrees: Vector3 = (25.0, -12.0, -50.0)
     color: Color = (0.30, 0.64, 0.16, 1.0)
     roughness: float = 0.46
     subdivision_levels: int = 2
@@ -121,7 +121,7 @@ LIGHT_RIG = (
         name="AppleKeyLight",
         location=(-3.0, -4.2, 5.9),
         target=(0.0, 0.0, 0.86),
-        energy=1050.0,
+        energy=600.0,
         size=1.5,
         color=(1.00, 0.96, 0.92, 1.0),
     ),
@@ -129,7 +129,7 @@ LIGHT_RIG = (
         name="AppleFillLight",
         location=(5.8, -2.2, 2.8),
         target=(0.0, 0.0, 0.38),
-        energy=120.0,
+        energy=80.0,
         size=4.8,
         color=(0.84, 0.90, 1.00, 1.0),
     ),
@@ -137,7 +137,7 @@ LIGHT_RIG = (
         name="AppleRimLight",
         location=(1.2, 4.8, 4.2),
         target=(0.0, 0.0, 0.90),
-        energy=180.0,
+        energy=120.0,
         size=1.8,
         color=(0.98, 0.98, 1.00, 1.0),
     ),
